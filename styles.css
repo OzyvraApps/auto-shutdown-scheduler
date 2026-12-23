@@ -157,3 +157,59 @@ nav a, .header-store, .button, .text-link, .microcopy, .trust-row span,
   .hero-actions .button{font-size:.9rem;max-width:100%;padding-inline:15px}
   .guide-hero h1{overflow-wrap:anywhere;letter-spacing:-.03em;font-size:clamp(2rem,8vw,2.65rem)}
 }
+
+/* Primary Microsoft Store download action; other guide buttons retain their style. */
+.button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 12px 21px;
+  color: #fff;
+  border: 1px solid #638dff;
+  border-radius: 14px;
+  background: linear-gradient(112deg,#155bc9 0%,#425bd9 100%);
+  box-shadow: 0 9px 24px rgba(31,78,216,.34), inset 0 1px 0 rgba(255,255,255,.2);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: .95rem;
+  font-weight: 650;
+  letter-spacing: -.012em;
+  line-height: 1.35;
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"] b {display:none}
+.button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"]::before {
+  content: "";
+  flex: 0 0 33px;
+  width: 33px;
+  height: 33px;
+  border-radius: 8px;
+  background:
+    linear-gradient(#f25022 0 0) 7px 7px/9px 9px no-repeat,
+    linear-gradient(#7fba00 0 0) 17px 7px/9px 9px no-repeat,
+    linear-gradient(#00a4ef 0 0) 7px 17px/9px 9px no-repeat,
+    linear-gradient(#ffb900 0 0) 17px 17px/9px 9px no-repeat,
+    #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,.17);
+}
+.button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"]::after {
+  content: "";
+  flex: 0 0 7px;
+  width: 7px;
+  height: 7px;
+  margin-left: 3px;
+  border-top: 2px solid rgba(255,255,255,.94);
+  border-right: 2px solid rgba(255,255,255,.94);
+  transform: rotate(45deg);
+}
+.button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"]:hover {
+  background: linear-gradient(112deg,#1c67d9 0%,#4c65e8 100%);
+  box-shadow: 0 12px 28px rgba(31,78,216,.45), inset 0 1px 0 rgba(255,255,255,.25);
+  transform: translateY(-2px);
+}
+.button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"]:active {transform:translateY(0);box-shadow:0 4px 12px rgba(31,78,216,.25)}
+@media(max-width:540px){
+  .button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"] {gap:10px;max-width:100%;padding:11px 15px;font-size:.9rem;white-space:normal}
+}
