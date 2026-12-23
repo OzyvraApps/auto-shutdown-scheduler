@@ -39,56 +39,11 @@ a:focus-visible { outline: 2px solid #abc8ff; outline-offset: 5px; border-radius
 .sky {
   z-index: -2;
   background: linear-gradient(180deg, transparent 62%, rgba(2, 4, 15, .78) 100%), radial-gradient(circle at 72% 24%, #152e6c 0, transparent 28%), radial-gradient(circle at 10% 78%, #5a174f 0, transparent 32%), linear-gradient(142deg, #070918 4%, #100b2d 49%, #071221 100%);
-  --star-core: rgba(245, 249, 255, .96);
-  --star-halo: rgba(173, 207, 255, .32);
-  --star-edge: rgba(133, 181, 255, .07);
 }
-/* A sparse, non-repeating 25-star scene inspired by the app's offline sky.
-   Only opacity changes; no canvas, JavaScript, network requests or moving layout. */
-.sky::before, .sky::after {
-  content: "";
-  background-repeat: no-repeat;
-}
+/* Independent 4–8.5s star breathing, with the app's cool white halo. */
 .sky::before {
-  opacity: .8;
-  background-image:
-    radial-gradient(circle 5px at 4% 12%, var(--star-core) 0%, var(--star-halo) 30%, var(--star-edge) 66%, transparent 100%),
-    radial-gradient(circle 3px at 13% 38%, var(--star-core) 0%, var(--star-halo) 33%, transparent 100%),
-    radial-gradient(circle 4px at 19% 8%, var(--star-core) 0%, var(--star-halo) 34%, transparent 100%),
-    radial-gradient(circle 6px at 26% 57%, var(--star-core) 0%, var(--star-halo) 28%, var(--star-edge) 65%, transparent 100%),
-    radial-gradient(circle 3px at 32% 19%, var(--star-core) 0%, var(--star-halo) 33%, transparent 100%),
-    radial-gradient(circle 4px at 36% 76%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 6px at 44% 34%, var(--star-core) 0%, var(--star-halo) 28%, var(--star-edge) 65%, transparent 100%),
-    radial-gradient(circle 3px at 51% 6%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 4px at 56% 61%, var(--star-core) 0%, var(--star-halo) 33%, transparent 100%),
-    radial-gradient(circle 5px at 63% 14%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 3px at 69% 46%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 4px at 74% 82%, var(--star-core) 0%, var(--star-halo) 33%, transparent 100%),
-    radial-gradient(circle 5px at 81% 29%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 3px at 86% 64%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 5px at 94% 9%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%),
-    radial-gradient(circle 4px at 97% 51%, var(--star-core) 0%, var(--star-halo) 33%, transparent 100%),
-    radial-gradient(circle 3px at 9% 85%, var(--star-core) 0%, var(--star-halo) 30%, transparent 100%);
-}
-.sky::after {
-  opacity: .78;
-  background-image:
-    radial-gradient(circle 8px at 8% 26%, #fff 0%, #e7f2ff 12%, var(--star-halo) 32%, var(--star-edge) 65%, transparent 100%),
-    radial-gradient(circle 5px at 22% 43%, #fff 0%, var(--star-halo) 31%, transparent 100%),
-    radial-gradient(circle 7px at 39% 11%, #fff 0%, #e7f2ff 12%, var(--star-halo) 34%, transparent 100%),
-    radial-gradient(circle 6px at 49% 52%, #fff 0%, #e7f2ff 12%, var(--star-halo) 34%, transparent 100%),
-    radial-gradient(circle 7px at 61% 36%, #fff 0%, #e7f2ff 12%, var(--star-halo) 34%, transparent 100%),
-    radial-gradient(circle 8px at 77% 7%, #fff 0%, #e7f2ff 12%, var(--star-halo) 32%, var(--star-edge) 65%, transparent 100%),
-    radial-gradient(circle 6px at 89% 19%, #fff 0%, #e7f2ff 12%, var(--star-halo) 34%, transparent 100%),
-    radial-gradient(circle 5px at 92% 78%, #fff 0%, var(--star-halo) 34%, transparent 100%);
-  animation: offline-sky-twinkle 7.5s ease-in-out infinite alternate;
-}
-@keyframes offline-sky-twinkle {
-  from { opacity: .52; }
-  to { opacity: .94; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .sky::after { animation: none; opacity: .78; }
+  content: "";
+  background: url("assets/offline-stars.svg") center / 100% 100% no-repeat;
 }
 
 .section-wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
