@@ -88,6 +88,7 @@ h1 i, h2 i { background: linear-gradient(115deg, #93b8ff, #c974ff); -webkit-back
 .guide-header .back-link { color: var(--muted); text-decoration: none; font-size: .76rem; font-weight: 800; }
 .guide-header .back-link:hover { color: var(--text); }
 .guide-hero { max-width: 800px; padding: 96px 0 58px; text-align: center; }
+.guide-hero .hero-actions { justify-content: center; }
 .guide-hero .eyebrow { margin-bottom: 20px; }
 .guide-hero h1 { margin-bottom: 22px; font-size: clamp(2.65rem, 6vw, 5.1rem); }
 .guide-lede { max-width: 680px; margin: 0 auto; color: var(--muted); font-size: 1.04rem; line-height: 1.78; }
