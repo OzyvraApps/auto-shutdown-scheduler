@@ -27,6 +27,11 @@ body {
 .included-card ul { margin: 0; padding: 0; list-style: none; }
 .included-card li { display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-top: 1px solid rgba(173,189,255,.1); color: #c6cee5; font-size: 1rem; line-height: 1.5; }
 .included-card b { color: #84e6b9; font-size: .875rem; font-weight: 700; }
+/* Readable inline references on dark surfaces, without overriding component links. */
+:where(a:link) { color: #9dc9ff; text-decoration-color: #79a6e6; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:where(a:visited) { color: #cdbfff; text-decoration-color: #b7a1eb; }
+:where(a:hover) { color: #e8efff; text-decoration-color: currentColor; }
+:where(a:active) { color: #b9d8ff; }
 a:focus-visible { outline: 2px solid #abc8ff; outline-offset: 5px; border-radius: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 
