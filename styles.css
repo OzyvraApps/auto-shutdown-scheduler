@@ -280,3 +280,13 @@ nav a, .header-store, .button, .text-link, .microcopy, .trust-row span,
 @media (max-width: 600px) {
   .guide-grid:has(> .feature-card > h2:only-child > .text-link) { grid-template-columns: 1fr; }
 }
+
+/* Optional visit measurement — equal choices, without blocking navigation. */
+.visit-consent { position: fixed; z-index: 20; left: 20px; bottom: 20px; width: min(420px, calc(100% - 40px)); padding: 18px; border: 1px solid rgba(146, 171, 238, .38); border-radius: 14px; color: #e6ecff; background: #141a2d; box-shadow: 0 12px 35px #0205159c; }
+.visit-consent p { margin: 0 0 14px; font-size: .88rem; line-height: 1.55; }
+.visit-consent a { color: #abcaff; }
+.visit-consent-actions { display: flex; gap: 10px; }
+.visit-consent-actions button { flex: 1; min-height: 42px; padding: 9px 12px; border: 1px solid #49577b; border-radius: 9px; color: #edf2ff; background: #202a46; font: 600 .85rem system-ui, sans-serif; cursor: pointer; }
+.visit-consent-actions button:hover { background: #303e63; }
+.visit-consent-actions button:focus-visible { outline: 2px solid #abc8ff; outline-offset: 3px; }
+@media (max-width: 540px) { .visit-consent { left: 12px; bottom: 12px; width: calc(100% - 24px); } }
