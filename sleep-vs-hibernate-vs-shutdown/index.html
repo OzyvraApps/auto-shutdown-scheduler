@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="description" content="Understand the differences between sleep, hibernate, shutdown and restart on Windows 11 and 10, including power use, session recovery and when to schedule each."/><meta name="robots" content="index, follow, max-image-preview:large"/><meta name="theme-color" content="#070916"/><link rel="icon" href="../favicon.ico" sizes="any"/><link rel="canonical" href="https://ozyvraapps.github.io/auto-shutdown-scheduler/sleep-vs-hibernate-vs-shutdown/"/><title>Sleep vs Hibernate vs Shutdown: Which Windows Power Mode Should You Use? | Ozyvra Apps</title><meta property="og:type" content="article"/><meta property="og:site_name" content="Ozyvra Apps"/><meta property="og:url" content="https://ozyvraapps.github.io/auto-shutdown-scheduler/sleep-vs-hibernate-vs-shutdown/"/><meta property="og:title" content="Sleep vs Hibernate vs Shutdown: Which Windows Power Mode Should You Use?"/><meta property="og:description" content="Understand the differences between sleep, hibernate, shutdown and restart on Windows 11 and 10, including power use, session recovery and when to schedule each."/><meta property="og:image" content="https://ozyvraapps.github.io/auto-shutdown-scheduler/assets/share.jpg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Auto Shutdown &amp; Scheduler for Windows by Ozyvra Apps"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Sleep vs Hibernate vs Shutdown: Which Windows Power Mode Should You Use?"/><meta name="twitter:description" content="Understand the differences between sleep, hibernate, shutdown and restart on Windows 11 and 10, including power use, session recovery and when to schedule each."/><meta name="twitter:image" content="https://ozyvraapps.github.io/auto-shutdown-scheduler/assets/share.jpg"/><link rel="stylesheet" href="../styles.css?v=seo-1"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization",
+      "name": "Ozyvra Apps",
+      "url": "https://ozyvraapps.github.io/auto-shutdown-scheduler/",
+      "sameAs": [
+        "https://github.com/OzyvraApps"
+      ],
+      "email": "OzyvraApps@outlook.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#website",
+      "name": "Ozyvra Apps",
+      "url": "https://ozyvraapps.github.io/auto-shutdown-scheduler/",
+      "publisher": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/sleep-vs-hibernate-vs-shutdown/#article",
+      "headline": "Sleep vs Hibernate vs Shutdown: Which Windows Power Mode Should You Use?",
+      "description": "Understand the differences between sleep, hibernate, shutdown and restart on Windows 11 and 10, including power use, session recovery and when to schedule each.",
+      "mainEntityOfPage": "https://ozyvraapps.github.io/auto-shutdown-scheduler/sleep-vs-hibernate-vs-shutdown/",
+      "author": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization"
+      },
+      "publisher": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization"
+      },
+      "image": [
+        "https://ozyvraapps.github.io/auto-shutdown-scheduler/assets/share.jpg"
+      ],
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#website"
+      },
+      "citation": [
+        "https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc",
+        "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+        "https://support.microsoft.com/en-gb/windows/experience/power-battery/power-settings-in-windows-11"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ozyvraapps.github.io/auto-shutdown-scheduler/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://ozyvraapps.github.io/auto-shutdown-scheduler/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sleep vs Hibernate vs Shutdown: Which Windows Power Mode Should You Use?",
+          "item": "https://ozyvraapps.github.io/auto-shutdown-scheduler/sleep-vs-hibernate-vs-shutdown/"
+        }
+      ]
+    }
+  ]
+}</script></head><body><div class="sky" aria-hidden="true"></div><header class="site-header guide-header"><a class="brand" href="../" aria-label="Auto Shutdown &amp; Scheduler home"><span class="brand-mark">⏻</span><span>Auto Shutdown <em>&amp;</em> Scheduler</span></a><nav aria-label="Primary navigation"><a href="../#features">Features</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav><a class="header-store" href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">Microsoft Store</a></header><main><section class="guide-hero section-wrap"><p class="eyebrow">WINDOWS 11 &amp; 10 GUIDE · OZYVRA APPS</p><h1>Sleep vs Hibernate vs Shutdown: Which Windows Power Mode Should You Use?</h1><p class="guide-lede">Leaving your computer for ten minutes is different from leaving it overnight or restarting it after maintenance. Choose the power action that matches your next session.</p></section><div class="guide-layout section-wrap"><article class="guide-article"><p class="guide-byline">By Ozyvra Apps</p><div class="guide-note"><strong>Quick answer:</strong> Use sleep for a short break, hibernate when you want to resume your session after a longer break with lower power use, and shutdown when you have finished your work. Restart is a different action: Windows starts up again automatically.</div><section><h2 id="compare">What happens in each power mode?</h2><div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table><thead><tr><th scope="col">Action</th><th scope="col">What happens to your session</th><th scope="col">Typical use</th></tr></thead><tbody><tr><th scope="row">Sleep</th><td>Session stays in memory; some power is still needed.</td><td>A short break when you expect to resume.</td></tr><tr><th scope="row">Hibernate</th><td>Windows saves the session to disk before powering down. Availability varies.</td><td>A longer break when you need to return to the same session.</td></tr><tr><th scope="row">Shutdown</th><td>Active user sessions and programs close; save your work first.</td><td>When you have finished for the day.</td></tr><tr><th scope="row">Restart</th><td>Windows closes the session and starts the system again.</td><td>When a restart is needed for updates or troubleshooting.</td></tr><tr><th scope="row">Lock</th><td>The PC remains on, but access to your session is restricted.</td><td>A short absence while background work must continue.</td></tr></tbody></table></div><p>Microsoft explains sleep and hibernation in its <a href="https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc">Windows power-mode guide</a>. Actual power consumption depends on the device, peripherals and supported sleep states. This table is a practical distinction, not a power benchmark.</p><div class="guide-note"><strong>Save important work first.</strong> No mode is a substitute for saving files or maintaining backups, and not every PC supports every power state.</div></section><section><h2 id="choose">Choose the right mode for your scenario</h2><h3>A short break while work is finished</h3><p>Sleep is convenient when you want to return quickly. If an upload, render or download should continue, locking the PC instead may be more appropriate because sleep can suspend the work.</p><h3>Leaving a laptop unplugged for longer</h3><p>Hibernate can preserve a session with lower power use than sleep when supported. Shutdown may be preferable when you do not need to resume the open session. Follow your hardware and battery requirements and save documents before leaving.</p><h3>Maintenance, updates or a clean start</h3><p>Restart when Windows or a trusted installer requests a reboot. Do not schedule a restart while a transfer, installation or important export is in progress.</p></section><section><h2 id="availability">Check which sleep states your computer supports</h2><p>Open Command Prompt and run the following read-only command to inspect available power states:</p><pre class="guide-code"><code>powercfg /a</code></pre><p>Microsoft documents this diagnostic in its <a href="https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options">Powercfg command guide</a>. If Hibernate is not available, consult the <a href="https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc">official power options instructions</a> and your device documentation. Do not force changes on a managed computer.</p></section><section><h2 id="automate">Schedule a power mode without using commands</h2><p>Auto Shutdown &amp; Scheduler includes a Timer, Schedule, Routine and smart monitors. Select the power action (such as Sleep, Hibernate, Lock or Shutdown), configure when the action should occur, and start the task. Check hardware availability before relying on sleep or hibernate.</p><p>For a session that should continue until a workload completes, choose a meaningful monitoring condition and test it while present. See the <a href="../auto-shutdown-after-inactivity/">inactivity guide</a> or <a href="../shut-down-pc-on-low-battery/">low-battery guide</a> for scenario-specific examples.</p></section><section class="guide-cta"><h2>Manage Windows power actions in one place</h2><p>Use Auto Shutdown &amp; Scheduler for countdowns, one-time schedules, recurring routines and smart monitors. All its automation features are free.</p><a class="button button-store" href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">Get it free on Microsoft Store</a></section><section class="guide-faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Does hibernate use less energy than sleep?</summary><p>Microsoft describes hibernation as using less power than sleep. The precise amount depends on the computer and its hardware.</p></details><details><summary>Will files keep downloading when Windows is sleeping?</summary><p>Do not assume a transfer continues through sleep. Behavior varies with sleep state, hardware and applications; keep the device awake if the transfer must finish.</p></details><details><summary>Is shutting down the same as pressing Restart?</summary><p>No. Restart brings the system back up; shutdown is intended to leave the computer off.</p></details></section><section id="sources"><h2>Official sources and further reading</h2><ul><li><a href="https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc">Microsoft Support power mode guide</a></li><li><a href="https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options">Microsoft Learn Powercfg reference</a></li><li><a href="https://support.microsoft.com/en-gb/windows/experience/power-battery/power-settings-in-windows-11">Windows power settings</a></li></ul><p>Windows behavior can vary with device hardware, versions and management settings. The technical references are published by Microsoft; this guide is prepared by Ozyvra Apps.</p></section><section id="related"><h2>Related Windows automation guides</h2><ul><li><a href="../auto-shutdown-after-inactivity/">Shut down after inactivity</a></li><li><a href="../shut-down-pc-on-low-battery/">Shut down on low battery</a></li><li><a href="../schedule-automatic-restart-windows/">Schedule an automatic restart</a></li><li><a href="../guides/">Browse all Windows automation guides</a></li></ul></section></article><aside class="guide-aside" aria-label="On this page"><p>ON THIS PAGE</p><a href="#compare">What happens in each power mode?</a><a href="#choose">Choose the right mode for your scenario</a><a href="#availability">Check which sleep states your computer supports</a><a href="#automate">Schedule a power mode without using commands</a><a href="#faq">FAQ</a><a href="#sources">Sources</a><a href="#related">Related guides</a></aside></div></main><footer class="site-footer section-wrap"><a class="brand" href="../"><span class="brand-mark">⏻</span><span>Auto Shutdown <em>&amp;</em> Scheduler</span></a><p>Published by Ozyvra Apps · Free Windows automation</p><a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy">Privacy policy</a></footer></body></html>

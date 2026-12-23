@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="description" content="Diagnose a Windows shutdown timer or scheduled power action that does not fire. Check app status, schedules, sleep states, action history and system permissions safely."/><meta name="robots" content="index, follow, max-image-preview:large"/><meta name="theme-color" content="#070916"/><link rel="icon" href="../favicon.ico" sizes="any"/><link rel="canonical" href="https://ozyvraapps.github.io/auto-shutdown-scheduler/windows-automatic-shutdown-not-working/"/><title>Windows Automatic Shutdown Not Working? How to Troubleshoot It | Ozyvra Apps</title><meta property="og:type" content="article"/><meta property="og:site_name" content="Ozyvra Apps"/><meta property="og:url" content="https://ozyvraapps.github.io/auto-shutdown-scheduler/windows-automatic-shutdown-not-working/"/><meta property="og:title" content="Windows Automatic Shutdown Not Working? How to Troubleshoot It"/><meta property="og:description" content="Diagnose a Windows shutdown timer or scheduled power action that does not fire. Check app status, schedules, sleep states, action history and system permissions safely."/><meta property="og:image" content="https://ozyvraapps.github.io/auto-shutdown-scheduler/assets/share.jpg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Auto Shutdown &amp; Scheduler for Windows by Ozyvra Apps"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Windows Automatic Shutdown Not Working? How to Troubleshoot It"/><meta name="twitter:description" content="Diagnose a Windows shutdown timer or scheduled power action that does not fire. Check app status, schedules, sleep states, action history and system permissions safely."/><meta name="twitter:image" content="https://ozyvraapps.github.io/auto-shutdown-scheduler/assets/share.jpg"/><link rel="stylesheet" href="../styles.css?v=seo-1"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization",
+      "name": "Ozyvra Apps",
+      "url": "https://ozyvraapps.github.io/auto-shutdown-scheduler/",
+      "sameAs": [
+        "https://github.com/OzyvraApps"
+      ],
+      "email": "OzyvraApps@outlook.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#website",
+      "name": "Ozyvra Apps",
+      "url": "https://ozyvraapps.github.io/auto-shutdown-scheduler/",
+      "publisher": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/windows-automatic-shutdown-not-working/#article",
+      "headline": "Windows Automatic Shutdown Not Working? How to Troubleshoot It",
+      "description": "Diagnose a Windows shutdown timer or scheduled power action that does not fire. Check app status, schedules, sleep states, action history and system permissions safely.",
+      "mainEntityOfPage": "https://ozyvraapps.github.io/auto-shutdown-scheduler/windows-automatic-shutdown-not-working/",
+      "author": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization"
+      },
+      "publisher": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#organization"
+      },
+      "image": [
+        "https://ozyvraapps.github.io/auto-shutdown-scheduler/assets/share.jpg"
+      ],
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://ozyvraapps.github.io/auto-shutdown-scheduler/#website"
+      },
+      "citation": [
+        "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+        "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown/",
+        "https://support.microsoft.com/en-gb/windows/experience/power-battery/power-settings-in-windows-11"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ozyvraapps.github.io/auto-shutdown-scheduler/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://ozyvraapps.github.io/auto-shutdown-scheduler/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Windows Automatic Shutdown Not Working? How to Troubleshoot It",
+          "item": "https://ozyvraapps.github.io/auto-shutdown-scheduler/windows-automatic-shutdown-not-working/"
+        }
+      ]
+    }
+  ]
+}</script></head><body><div class="sky" aria-hidden="true"></div><header class="site-header guide-header"><a class="brand" href="../" aria-label="Auto Shutdown &amp; Scheduler home"><span class="brand-mark">⏻</span><span>Auto Shutdown <em>&amp;</em> Scheduler</span></a><nav aria-label="Primary navigation"><a href="../#features">Features</a><a href="../guides/">Guides</a><a href="../about/">About</a></nav><a class="header-store" href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">Microsoft Store</a></header><main><section class="guide-hero section-wrap"><p class="eyebrow">WINDOWS 11 &amp; 10 GUIDE · OZYVRA APPS</p><h1>Windows Automatic Shutdown Not Working? How to Troubleshoot It</h1><p class="guide-lede">A shutdown task worked yesterday but did nothing today. Start by separating a rule that never triggered from a confirmed action that Windows did not execute.</p></section><div class="guide-layout section-wrap"><article class="guide-article"><p class="guide-byline">By Ozyvra Apps</p><div class="guide-note"><strong>Quick answer:</strong> Check whether the task is active and whether the selected condition was actually met. Verify the computer was awake at the planned time, inspect the app’s action history, and test with a harmless action before attempting another shutdown.</div><section><h2 id="check">1. Check the active task and selected action</h2><ol class="guide-steps"><li><strong>Confirm the app is running.</strong> Restore it from the system tray and make sure the intended timer, schedule, routine or monitor is armed.</li><li><strong>Verify date, time and action.</strong> Check hours and minutes, selected days, local time, and whether the action is Shutdown or a different power action.</li><li><strong>Check the monitor state.</strong> Look at the current values and confirmation period. A threshold can reset if activity returns.</li><li><strong>Open Action History.</strong> Look for the active, completed, cancelled or failed run. A cancelled warning and a failed execution require different troubleshooting.</li></ol></section><section><h2 id="symptoms">2. Identify the symptom before attempting a fix</h2><div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table"><table><thead><tr><th scope="col">Symptom</th><th scope="col">Likely area to investigate</th></tr></thead><tbody><tr><th scope="row">Timer never started</th><td>Check task settings and app state.</td></tr><tr><th scope="row">Countdown resets during monitoring</th><td>A condition may no longer be satisfied.</td></tr><tr><th scope="row">Scheduled time passed while asleep</th><td>The task may not have had an opportunity to run; check wake/resume behavior.</td></tr><tr><th scope="row">Warning appeared but task did not run</th><td>Inspect cancellation and Action History.</td></tr><tr><th scope="row">Action recorded as failed</th><td>Review the action, permissions and hardware support.</td></tr><tr><th scope="row">A shutdown countdown appears from another program</th><td>Identify the task source; use the relevant cancel method.</td></tr></tbody></table></div></section><section><h2 id="windows">3. Check Windows power capabilities and permissions</h2><p>If sleep or hibernate is the selected action, check supported states with the following read-only diagnostic:</p><pre class="guide-code"><code>powercfg /a</code></pre><p>If the symptom involves Windows failing to sleep automatically, the following command can help identify applications or drivers that request continued activity:</p><pre class="guide-code"><code>powercfg /requests</code></pre><p>These commands are documented by Microsoft (<a href="https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options">Powercfg reference</a>). They are diagnostics, not fixes. A power request is not proof that a shutdown has been blocked, and you should not override driver or application restrictions casually.</p><p>Windows shutdown also requires appropriate user rights, as explained in the <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown/">shutdown command documentation</a>. On managed PCs, contact the administrator if the action is restricted. Do not bypass enterprise policies, disable security software or edit the registry to force a shutdown.</p></section><section><h2 id="safe">4. Test with a harmless action before another shutdown</h2><p>Save any open files first. In Auto Shutdown &amp; Scheduler, create a short test using Lock instead of Shutdown, when practical. This lets you verify the timer or monitor and warning behavior without powering off the machine, although it does not prove that Windows will permit shutdown. Confirm you can unlock the PC before testing.</p><p>If the test succeeds, check the original power action and any related settings. Avoid using a forced shutdown as a first response; it can close programs before their work is saved. If you need to stop an existing countdown, see the <a href="../cancel-automatic-shutdown-windows/">automatic shutdown cancellation guide</a>.</p></section><section><h2 id="support">5. Gather details if the problem persists</h2><p>Record the app version, Windows version, selected action, planned time, monitor state and relevant Action History result. Check whether the same symptom occurs on a short supervised test. You can use the in-app Support Center and share a screenshot if useful; remove private information first.</p><p>For network conditions, compare the selected trigger against our <a href="../shutdown-when-internet-disconnects/">internet-disconnection guide</a>. If a timer rather than a monitor is involved, review the <a href="../shutdown-timer-windows/">timer setup guide</a>.</p></section><section class="guide-cta"><h2>Manage Windows power actions in one place</h2><p>Use Auto Shutdown &amp; Scheduler for countdowns, one-time schedules, recurring routines and smart monitors. All its automation features are free.</p><a class="button button-store" href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">Get it free on Microsoft Store</a></section><section class="guide-faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Why does a shutdown monitor keep waiting?</summary><p>Its activity condition may not have remained satisfied for the configured period, or a compatible rule may require another condition. Check current state first.</p></details><details><summary>Will a scheduled shutdown always wake a sleeping PC?</summary><p>No. Waking capability depends on the hardware, Windows settings and how a specific scheduling tool operates. Do not rely on a sleeping PC without a supervised test.</p></details><details><summary>Should I use a forced shutdown to fix the problem?</summary><p>No. Identify the cause first. Forcing applications to close can cause loss of unsaved work.</p></details></section><section id="sources"><h2>Official sources and further reading</h2><ul><li><a href="https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options">Microsoft Powercfg commands</a></li><li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown/">Microsoft shutdown command and permissions</a></li><li><a href="https://support.microsoft.com/en-gb/windows/experience/power-battery/power-settings-in-windows-11">Microsoft Windows 11 power settings</a></li></ul><p>Windows behavior can vary with device hardware, versions and management settings. The technical references are published by Microsoft; this guide is prepared by Ozyvra Apps.</p></section><section id="related"><h2>Related Windows automation guides</h2><ul><li><a href="../cancel-automatic-shutdown-windows/">Cancel automatic shutdown</a></li><li><a href="../shutdown-timer-windows/">Set a Windows shutdown timer</a></li><li><a href="../shutdown-when-internet-disconnects/">Monitor internet disconnection</a></li><li><a href="../guides/">Browse all Windows automation guides</a></li></ul></section></article><aside class="guide-aside" aria-label="On this page"><p>ON THIS PAGE</p><a href="#check">1. Check the active task and selected action</a><a href="#symptoms">2. Identify the symptom before attempting a fix</a><a href="#windows">3. Check Windows power capabilities and permissions</a><a href="#safe">4. Test with a harmless action before another shutdown</a><a href="#support">5. Gather details if the problem persists</a><a href="#faq">FAQ</a><a href="#sources">Sources</a><a href="#related">Related guides</a></aside></div></main><footer class="site-footer section-wrap"><a class="brand" href="../"><span class="brand-mark">⏻</span><span>Auto Shutdown <em>&amp;</em> Scheduler</span></a><p>Published by Ozyvra Apps · Free Windows automation</p><a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy">Privacy policy</a></footer></body></html>
