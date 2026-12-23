@@ -225,3 +225,58 @@ nav a, .header-store, .button, .text-link, .microcopy, .trust-row span,
 @media(max-width:540px){
   .button-store[href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR"] {gap:10px;max-width:100%;padding:11px 15px;font-size:.9rem;white-space:normal}
 }
+
+/* Compact guide directory; descriptive feature cards elsewhere stay unchanged. */
+.guide-grid:has(> .feature-card > h2:only-child > .text-link) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.guide-grid > .feature-card:has(> h2:only-child > .text-link:only-child) {
+  display: flex;
+  min-height: 64px;
+  padding: 0;
+  border-radius: 12px;
+  background: rgba(18, 24, 43, .73);
+  transition: background .2s ease, border-color .2s ease;
+}
+.guide-grid > .feature-card:has(> h2:only-child > .text-link:only-child):is(:hover, :focus-within) {
+  border-color: rgba(126, 157, 255, .55);
+  background: rgba(34, 45, 80, .89);
+}
+.guide-grid > .feature-card > h2:only-child:has(> .text-link:only-child) {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  letter-spacing: -.015em;
+}
+.guide-grid > .feature-card > h2:only-child > .text-link:only-child {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  flex: 1;
+  align-items: center;
+  padding: 13px 17px;
+  color: #dce5fc;
+  font-size: .95rem;
+  font-weight: 650;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.guide-grid > .feature-card > h2:only-child > .text-link:only-child::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid #8da9ed;
+  border-right: 2px solid #8da9ed;
+  transform: rotate(45deg);
+  margin-right: 3px;
+}
+.guide-grid > .feature-card > h2:only-child > .text-link:only-child:hover { color: #fff; }
+.guide-grid > .feature-card > h2:only-child > .text-link:only-child:focus-visible { outline-offset: -3px; border-radius: 11px; }
+@media (max-width: 900px) {
+  .guide-grid:has(> .feature-card > h2:only-child > .text-link) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .guide-grid:has(> .feature-card > h2:only-child > .text-link) { grid-template-columns: 1fr; }
+}
